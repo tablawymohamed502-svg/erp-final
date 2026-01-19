@@ -1,16 +1,21 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Users Management Module (ERP System)
 
-Currently, two official plugins are available:
+This project is a Users Management Page built with React as part of an ERP system module. It allows users to view, search, and filter user data fetched from an external API.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠 Technical Decisions
+* **[span_5](start_span)React Functional Components & Hooks:** The entire application is built using functional components and hooks as required by the task constraints[span_5](end_span).
+* **[span_6](start_span)State Management:** I used State Management to organize the data flow and avoid excessive prop drilling[span_6](end_span).
+* **[span_7](start_span)Real-time Search:** Implemented instant filtering by Name and Email without page refreshes[span_7](end_span).
+* **[span_8](start_span)Data Fetching:** Fetching users from the JSONPlaceholder API[span_8](end_span).
 
-## React Compiler
+## 💡 Assumptions Made
+* Search is case-insensitive for a better user experience.
+* [span_9](start_span)Loading, Error, and Empty states are handled to ensure good UX[span_9](end_span).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Setup Steps
+1. **Clone the repository:** `git clone https://github.com/tablawymohamed502-svg/erp-final`
+2. **Install dependencies:** `npm install`
+3. **Run the application:** `npm run dev`
+  
